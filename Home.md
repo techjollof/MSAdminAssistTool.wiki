@@ -1,116 +1,98 @@
-<html>
-<body>
-
 <h1>MSAdminAssistTool – Microsoft 365 Admin PowerShell Utility</h1>
+
 <h2>Overview</h2>
-<p><strong>MSAdminAssistTool</strong> is a modular PowerShell toolset developed to simplify and automate daily administrative tasks in Microsoft 365. It helps IT admins collect detailed mailbox and licensing data, identify inactive users, and manage message-level actions like folder moves using Microsoft Graph API.</p>
-<p>Whether you're auditing your environment or managing large-scale data operations, MSAdminAssistTool provides a consistent and scriptable solution.</p>
+
+<p>
+<strong>MSAdminAssistTool</strong> is a PowerShell-based toolkit developed to help Microsoft 365 administrators automate and simplify routine tasks across Exchange Online, Entra ID (Azure AD), and other M365 services. 
+It provides a modular approach to gathering mailbox insights, user license data, and activity logs, while also offering message-level operations using the Microsoft Graph API.
+</p>
+
+<p>
+Designed with flexibility and scale in mind, the tool supports environments of all sizes—from small business tenants to enterprise-scale deployments. 
+It is especially useful for IT support staff, M365 engineers, and cloud administrators looking to improve operational efficiency, streamline reporting, and enforce data lifecycle policies.
+</p>
+
+<p>
+Whether you need to audit mailbox usage, generate compliance-ready reports, identify inactive accounts, or automate message clean-up tasks, 
+<strong>MSAdminAssistTool</strong> provides reliable building blocks to get the job done—scripted, repeatable, and customizable.
+</p>
 
 <h2>🔧 Key Features</h2>
-<ul>
-<li>
-<p>✅ Connect to Microsoft 365 (Exchange Online + Graph API)</p>
-</li>
-<li>
-<p>📦 Generate mailbox reports including size, folder counts, and item statistics</p>
-</li>
-<li>
-<p>🧾 Export Microsoft 365 user license and sign-in activity reports</p>
-</li>
-<li>
-<p>🚫 Identify inactive users based on customizable thresholds</p>
-</li>
-<li>
-<p>📬 Move messages across folders with Microsoft Graph API (optional module)</p>
-</li>
-<li>
-<p>📊 Export reports to CSV for compliance or audits</p>
-</li>
-<li>
-<p>🔄 Reusable and modular functions with error logging</p>
-</li>
-</ul>
-<hr>
-<h2>💼 Use Cases</h2>
-<ul>
-<li>
-<p>Perform regular mailbox health checks</p>
-</li>
-<li>
-<p>Export user license status for budget and compliance reviews</p>
-</li>
-<li>
-<p>Detect inactive users for cleanup or deprovisioning</p>
-</li>
-<li>
-<p>Script message clean-up or reorganization operations</p>
-</li>
-</ul>
-<hr>
-<h2>🧰 Modules (Included Scripts)</h2>
 
-Script Name | Purpose
--- | --
-Connect-M365.ps1 | Authenticates to Exchange Online & Graph API
-Get-MailboxSummary.ps1 | Retrieves mailbox size and folder stats
-Get-LicensingReport.ps1 | Exports license info and last sign-in data
-Move-MessageAcross.ps1 | Moves messages using Microsoft Graph API
-
-
-<hr>
-<h2>📂 Folder Structure</h2>
-<pre><code>MSAdminAssistTool/
-├── Connect-M365.ps1
-├── Get-MailboxSummary.ps1
-├── Get-LicensingReport.ps1
-├── Move-MessageAcross.ps1
-├── Utils.ps1
-├── Reports/
-└── README.md
-</code></pre>
-<hr>
-<h2>⚙️ Requirements</h2>
 <ul>
-<li>
-<p>PowerShell 7.x (recommended)</p>
-</li>
-<li>
-<p>ExchangeOnlineManagement module</p>
-</li>
-<li>
-<p>Microsoft Graph PowerShell SDK</p>
-</li>
-<li>
-<p>Entra ID admin rights (for sign-in/license reports)</p>
-</li>
-<li>
-<p>Mailbox access permissions (for folder/message reports)</p>
-</li>
+  <li>Connect to Microsoft 365 (Exchange Online and Microsoft Graph)</li>
+  <li>Generate mailbox reports including size, folder counts, and item statistics</li>
+  <li>Export Microsoft 365 user license and sign-in activity reports</li>
+  <li>Identify inactive users based on customizable thresholds</li>
+  <li>Move messages across folders using Microsoft Graph API (optional module)</li>
+  <li>Export reports to CSV for compliance or audits</li>
+  <li>Reusable and modular functions with error handling and logging</li>
 </ul>
-<hr>
-<h2>🚀 Quick Start</h2>
+
+<h2>Use Cases</h2>
+
+<ul>
+  <li>Perform mailbox health checks</li>
+  <li>Export license and usage data for audits</li>
+  <li>Identify and manage inactive users</li>
+  <li>Automate message management tasks</li>
+</ul>
+
+<h2>Included Scripts</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Script Name</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Connect-M365.ps1</code></td>
+      <td>Authenticates to Exchange Online and Microsoft Graph API</td>
+    </tr>
+    <tr>
+      <td><code>Get-MailboxSummary.ps1</code></td>
+      <td>Retrieves mailbox size, folder statistics, and item counts</td>
+    </tr>
+    <tr>
+      <td><code>Get-LicensingReport.ps1</code></td>
+      <td>Exports user license data and last sign-in activity</td>
+    </tr>
+    <tr>
+      <td><code>Move-MessageAcross.ps1</code></td>
+      <td>Moves messages between folders using Graph API</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Requirements</h2>
+
+<ul>
+  <li>PowerShell 7.x (recommended)</li>
+  <li>Microsoft Graph PowerShell SDK</li>
+  <li>ExchangeOnlineManagement PowerShell module</li>
+  <li>Admin rights in Microsoft 365 (Entra ID and Exchange Online)</li>
+</ul>
+
+<h2>Quick Start</h2>
+
 <ol>
-<li>
-<p>Open PowerShell as Administrator</p>
-</li>
-<li>
-<p>Clone or download the tool:</p>
-<pre><code class="language-powershell">git clone https://your-repo-url/MSAdminAssistTool.git
-cd MSAdminAssistTool
-</code></pre>
-</li>
-<li>
-<p>Run the connection script:</p>
-<pre><code class="language-powershell">.\Connect-M365.ps1
-</code></pre>
-</li>
-<li>
-<p>Execute a module, for example:</p>
-<pre><code class="language-powershell">.\Get-LicensingReport.ps1 -InactiveDaysThreshold 90
-</code></pre>
-</li>
+  <li>Clone or download the repository:</li>
+  <pre><code>git clone https://your-repo-url/MSAdminAssistTool.git</code></pre>
+  <li>Navigate to the tool folder:</li>
+  <pre><code>cd MSAdminAssistTool</code></pre>
+  <li>Connect to Microsoft 365:</li>
+  <pre><code>.\Connect-M365.ps1</code></pre>
+  <li>Run any module script. For example, to get a license report:</li>
+  <pre><code>.\Get-LicensingReport.ps1 -InactiveDaysThreshold 90</code></pre>
 </ol>
-<hr>
-<p>Would you like a downloadable <code inline="">.md</code> file or a SharePoint-ready version with HTML formatting?</p></body></html><!--EndFragment-->
-</body>
-</html>
+
+<h2>Next Steps</h2>
+
+<ul>
+  <li>Review each script’s built-in help with <code>-? </code> for usage details</li>
+  <li>Configure automation or scheduling as needed</li>
+  <li>Customize output paths and logging behavior as desired</li>
+</ul>
