@@ -1,12 +1,11 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Here's a <strong>first wiki page draft</strong> for your <code inline="">MSAdminAssistTool</code> PowerShell utility, written in <strong>Markdown</strong> (ideal for GitHub Wiki or SharePoint modern pages):</p>
-<hr>
-<h1>📘 MSAdminAssistTool – Microsoft 365 Admin PowerShell Utility</h1>
+
+<h1>MSAdminAssistTool – Microsoft 365 Admin PowerShell Utility</h1>
 <h2>Overview</h2>
 <p><strong>MSAdminAssistTool</strong> is a modular PowerShell toolset developed to simplify and automate daily administrative tasks in Microsoft 365. It helps IT admins collect detailed mailbox and licensing data, identify inactive users, and manage message-level actions like folder moves using Microsoft Graph API.</p>
 <p>Whether you're auditing your environment or managing large-scale data operations, MSAdminAssistTool provides a consistent and scriptable solution.</p>
-<hr>
+
 <h2>🔧 Key Features</h2>
 <ul>
 <li>
