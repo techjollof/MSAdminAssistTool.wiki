@@ -1,0 +1,11 @@
+# EntraIDAdmin Help Files
+- [Perform-MgUserLicenseUpgrade.md](Perform-MgUserLicenseUpgrade.md)
+- [Provision-MgUserAccount.md](Provision-MgUserAccount.md)
+- [UserLicensesManager.md](UserLicensesManager.md)
+- [Register-AppOnly.md](Register-AppOnly.md)
+- [Create-SelfSignedCertificate.md](Create-SelfSignedCertificate.md)
+- [PasswordExpirationNotifier.md](PasswordExpirationNotifier.md)
+- [Config.md](Config.md)
+- [ExtensiveTechnicalReadMe.md](ExtensiveTechnicalReadMe.md)
+- [RegisterAppOnly.md](RegisterAppOnly.md)
+- [CreateSelfSignedCertificate.md](CreateSelfSignedCertificate.md)
