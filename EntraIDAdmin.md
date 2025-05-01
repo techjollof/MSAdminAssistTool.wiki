@@ -1,4 +1,3 @@
-# EntraIDAdmin Help Files
 
 ## PasswordExpiryNotifier
 - [Advanced Technical Documentation](EntraIDAdmin/PasswordExpiryNotifier/AdvancedPasswordExpirationNotifier.md)
