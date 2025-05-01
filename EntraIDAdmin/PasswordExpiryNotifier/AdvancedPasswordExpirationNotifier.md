@@ -1,4 +1,4 @@
-# Advanced Technical Documentation
+# Extensive Technical Documentation: Password Expiry Notification System
 
 ## Table of Contents
 

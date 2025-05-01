@@ -1,14 +1,14 @@
 # EntraIDAdmin Help Files
 
 ## PasswordExpiryNotifier
-- [Advanced Technical Documentation](EntraIDAdmin/PasswordExpiryNotifier/AdvancedPasswordExpirationNotifier.md)
+- [Extensive Technical Documentation: Password Expiry Notification System](EntraIDAdmin/PasswordExpiryNotifier/AdvancedPasswordExpirationNotifier.md)
 - [Configuration for Email Service & MS Graph Authentication](EntraIDAdmin/PasswordExpiryNotifier/Config.md)
-- [Self-Signed Certificate Generation](EntraIDAdmin/PasswordExpiryNotifier/New-SelfSignedCertificate.md)
-- [Password Expiry Notification System  ](EntraIDAdmin/PasswordExpiryNotifier/PasswordExpirationNotifier.md)
-- [Register AppOnly](EntraIDAdmin/PasswordExpiryNotifier/Register-AppOnly.md)
+- [Self-Signed Certificate Generation Help](EntraIDAdmin/PasswordExpiryNotifier/New-SelfSignedCertificate.md)
+- [**Password Expiry Notification System**  ](EntraIDAdmin/PasswordExpiryNotifier/PasswordExpirationNotifier.md)
+- [RegisterAppOnly Help](EntraIDAdmin/PasswordExpiryNotifier/Register-AppOnly.md)
 
 ## UserLicensesManager
-- [Perform-MgUserLicenseUpgrade](EntraIDAdmin/UserLicensesManager/Perform-MgUserLicenseUpgrade.md)
+- [📦 `Perform-MgUserLicenseUpgrade` Documentation](EntraIDAdmin/UserLicensesManager/Perform-MgUserLicenseUpgrade.md)
 - [📘 Microsoft 365 User Provisioning](EntraIDAdmin/UserLicensesManager/Provision-MgUserAccount.md)
-- [Provisioning and License Management Summary](EntraIDAdmin/UserLicensesManager/UserLicensesManager.md)
+- [Microsoft 365 User Provisioning and License Management](EntraIDAdmin/UserLicensesManager/UserLicensesManager.md)
 

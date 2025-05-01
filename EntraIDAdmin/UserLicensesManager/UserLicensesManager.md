@@ -1,4 +1,4 @@
-# Provisioning and License Management Summary
+# Microsoft 365 User Provisioning and License Management
 
 ## 📑 Table of Contents
 
