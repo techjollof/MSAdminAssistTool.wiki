@@ -1,4 +1,4 @@
-# Register AppOnly
+# RegisterAppOnly Help
 
 ## Overview
 
