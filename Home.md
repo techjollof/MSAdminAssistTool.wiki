@@ -1,4 +1,4 @@
 # Admin Tools Wiki
 
-## Available Modules
+## Admin Modules
 - [EntraIDAdmin](EntraIDAdmin)
