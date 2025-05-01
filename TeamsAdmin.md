@@ -1,1 +1,0 @@
-# TeamsAdmin Help Files
