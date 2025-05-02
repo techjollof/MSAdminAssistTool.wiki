@@ -1,2 +1,0 @@
-# EntraIDAdmin help Files
-
