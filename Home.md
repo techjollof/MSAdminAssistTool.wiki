@@ -1,5 +1,8 @@
 # Admin Tools Wiki
 
-## Admin Modules
-- [EntraIDAdmin](EntraIDAdmin)
-- [EXOAdmin](EXOAdmin)
+## Modules
+- [EntraIDAdmin](EntraIDAdmin/Index)
+- [EXOAdmin](EXOAdmin/Index)
+
+## Independent Projects
+- [Independent Projects](RootProjects/Index)
