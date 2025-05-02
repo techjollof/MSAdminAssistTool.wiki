@@ -1,8 +1,15 @@
 # Admin Tools Wiki
 
 ## Modules
-- [EntraIDAdmin](EntraIDAdmin/Index)
-- [EXOAdmin](EXOAdmin/Index)
+
+### EntraIDAdmin
+- [LicenseInfoLastLogin](EntraIDAdmin_LicenseInfoLastLogin)
+- [PasswordExpiryNotifier](EntraIDAdmin_PasswordExpiryNotifier)
+- [UserLicensesManager](EntraIDAdmin_UserLicensesManager)
+
+### EXOAdmin
+- [MailboxFolderPolicyTag](EXOAdmin_MailboxFolderPolicyTag)
+- [MoveEmails](EXOAdmin_MoveEmails)
 
 ## Independent Projects
-- [Independent Projects](RootProjects/Index)
+
