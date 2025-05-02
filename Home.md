@@ -2,4 +2,3 @@
 
 ## Admin Modules
 - [EntraIDAdmin](EntraIDAdmin)
-- [EXOAdmin](EXOAdmin)
