@@ -1,4 +1,7 @@
 
+## LicenseInfoLastLogin
+- [User License Report and LastSignIn Report](EntraIDAdmin/LicenseInfoLastLogin/Get-LicenseAndLastSignInReport.md)
+
 ## PasswordExpiryNotifier
 - [Advanced Technical Documentation](EntraIDAdmin/PasswordExpiryNotifier/AdvancedPasswordExpirationNotifier.md)
 - [Configuration for Email Service & MS Graph Authentication](EntraIDAdmin/PasswordExpiryNotifier/Config.md)
